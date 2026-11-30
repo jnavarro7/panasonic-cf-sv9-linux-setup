@@ -1,15 +1,24 @@
-# ubuntu-24.04-panasonic-setup
- Running linux on the Panasonic CF-SV9
+# Ubuntu 24.04 Panasonic CF-SV9 Setup
 
-Putting together documents and scripts to help me automate the setup of this laptop that I plan to use for development. 
+**Running Linux on the Panasonic CF-SV9 Let's Note**
 
-The panasonic CF-SV9 is a Japanese domestic market laptop, the keyboard is in japanese, it has a circular trackpad, I love the design!
+This repository contains documents and scripts to automate the setup of a Panasonic CF-SV9 for development use.
 
-Hope other Let's note users find this useful. 
+## About This Laptop
 
-Work in progres. . .
+The Panasonic CF-SV9 is a Japanese domestic market laptop featuring a circular trackpad with Japanese keyboard layout. I appreciate this design!
 
-## To do
+The goal is to enable other Let's Note users to run Linux successfully on their machines.
 
-Add instructions on how to install Ubuntu 24.04 LTS linux on the machine. 
-Instructions on how to setup the machine. 
+## Status
+
+- **Status**: Work in progress
+
+## To Do
+
+- Add instructions for installing Ubuntu 24.04 LTS
+- Document the setup process step-by-step
+
+---
+
+*Author: jn | Date: November 2026* 
